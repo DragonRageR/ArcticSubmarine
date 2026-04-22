@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ArcticSubmarine/ArcticSubmarine.vcxproj" Id="6798af8b-74cb-4061-b68f-a306efdc2b1d" />
+</Solution>
